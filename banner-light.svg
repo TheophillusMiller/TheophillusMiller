@@ -1,0 +1,36 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="260" fill="#F4F3EE" />
+  <rect x="0.5" y="0.5" width="1199" height="259" stroke="#D6D4CC" />
+
+  
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#E5E3DB" />
+  <line x1="0" y1="206" x2="1200" y2="206" stroke="#E5E3DB" />
+  <line x1="880" y1="54" x2="880" y2="206" stroke="#E5E3DB" />
+
+  
+  <path d="M16 30V16H30" stroke="#FF4D00" stroke-width="1.5" />
+  <path d="M1184 30V16H1170" stroke="#FF4D00" stroke-width="1.5" />
+  <path d="M16 230V244H30" stroke="#FF4D00" stroke-width="1.5" />
+  <path d="M1184 230V244H1170" stroke="#FF4D00" stroke-width="1.5" />
+
+  
+  <circle cx="44" cy="34" r="4" fill="#FF4D00" />
+  <text x="58" y="38" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2">PROFILE INDEX // 2026</text>
+  <text x="1156" y="38" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">THEOPHILLUSMILLER</text>
+
+  
+  <text x="42" y="132" fill="#0A0A0B" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">LINKAR</text>
+  <text x="268" y="132" fill="#FF4D00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="600" letter-spacing="1">// THEO</text>
+
+  
+  <text x="44" y="170" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Full-stack platforms, interactive 3D web, and browser-native utilities built with restraint.</text>
+
+  
+  <text x="908" y="114" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="2">FOCUS</text>
+  <text x="908" y="136" fill="#0A0A0B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Web Systems &amp; 3D UI</text>
+  <text x="908" y="164" fill="#FF4D00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">● OPEN FOR PROJECTS</text>
+
+  
+  <text x="44" y="231" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">NEXT.JS · TYPESCRIPT · DJANGO · THREE.JS · GSAP · TAILWIND CSS</text>
+  <text x="1156" y="231" text-anchor="end" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">PORTFOLIO // LINKAR</text>
+</svg>
