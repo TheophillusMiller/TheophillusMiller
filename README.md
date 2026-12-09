@@ -14,7 +14,7 @@ Student at Hinthar building role-isolated web platforms, interactive 3D interfac
 | :--- | :--- | :--- | :--- |
 | **Hinthar School Management System** | Full-Stack Platform | Next.js, Django, TypeScript, Tailwind CSS | [Live Demo](https://hintharone.vercel.app) *(Private Repo)* |
 | **CoverClip (`mp3-to-mp4`)** | Client-Side Media | Next.js, TypeScript, FFmpeg WASM | [Repository](https://github.com/TheophillusMiller/mp3-to-mp4) · [Live Demo](https://mp3-to-mp4-five.vercel.app) |
-| **Text to Word** | Browser Utility | JavaScript, Vite, `docx` | [Repository](https://github.com/TheophillusMiller/text-to-word) |
+| **Text to Word** | Browser Utility | JavaScript, Vite, `docx` | [Repository](https://github.com/TheophillusMiller/text-to-word) · [Live Demo](https://text-to-word-iota.vercel.app) |
 | **Portfolio (`my-portfolio`)** | Interactive 3D & UI | Next.js, Three.js, GSAP, Tailwind CSS | [Live Preview](https://theophillus.is-a.dev) |
 
 ### Core Stack
