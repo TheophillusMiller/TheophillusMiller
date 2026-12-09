@@ -15,7 +15,7 @@ Student at Hinthar building role-isolated web platforms, interactive 3D interfac
 | **Hinthar School Management System** | Full-Stack Platform | Next.js, Django, TypeScript, Tailwind CSS | [Live Demo](https://hintharone.vercel.app) *(Private Repo)* |
 | **CoverClip (`mp3-to-mp4`)** | Client-Side Media | Next.js, TypeScript, FFmpeg WASM | [Repository](https://github.com/TheophillusMiller/mp3-to-mp4) · [Live Demo](https://mp3-to-mp4-five.vercel.app) |
 | **Text to Word** | Browser Utility | JavaScript, Vite, `docx` | [Repository](https://github.com/TheophillusMiller/text-to-word) |
-| **Portfolio (`my-portfolio`)** | Interactive 3D & UI | Next.js, Three.js, GSAP, Tailwind CSS | [Live Preview](https://my-portfolio-chi-lilac-56.vercel.app) |
+| **Portfolio (`my-portfolio`)** | Interactive 3D & UI | Next.js, Three.js, GSAP, Tailwind CSS | [Live Preview](https://theophillus.is-a.dev) |
 
 ### Core Stack
 
@@ -23,4 +23,4 @@ Student at Hinthar building role-isolated web platforms, interactive 3D interfac
 
 ---
 
-**[Portfolio](https://my-portfolio-chi-lilac-56.vercel.app)** · **[Email](mailto:linkar335@gmail.com)**
+**[Portfolio](https://theophillus.is-a.dev)** · **[Email](mailto:linkar335@gmail.com)**
