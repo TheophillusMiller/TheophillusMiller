@@ -12,6 +12,7 @@ Student at Hinthar building role-isolated web platforms, interactive 3D interfac
 
 | Project | Discipline | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Verlet** | 3D Physics DSL | Next.js, React Three Fiber, Zod, AI SDK, GSAP | [Repository](https://github.com/TheophillusMiller/verlet) · [Live Demo](https://verlet-swart.vercel.app) |
 | **Hinthar School Management System** | Full-Stack Platform | Next.js, Django, TypeScript, Tailwind CSS | [Live Demo](https://hintharone.vercel.app) *(Private Repo)* |
 | **CoverClip (`mp3-to-mp4`)** | Client-Side Media | Next.js, TypeScript, FFmpeg WASM | [Repository](https://github.com/TheophillusMiller/mp3-to-mp4) · [Live Demo](https://mp3-to-mp4-five.vercel.app) |
 | **Text to Word** | Browser Utility | JavaScript, Vite, `docx` | [Repository](https://github.com/TheophillusMiller/text-to-word) · [Live Demo](https://text-to-word-iota.vercel.app) |
@@ -19,7 +20,7 @@ Student at Hinthar building role-isolated web platforms, interactive 3D interfac
 
 ### Core Stack
 
-`Next.js` · `TypeScript` · `React` · `Python` · `Django` · `Three.js` · `GSAP` · `Tailwind CSS` · `PostgreSQL`
+`Next.js` · `TypeScript` · `React` · `Python` · `Django` · `Three.js` · `React Three Fiber` · `Zod` · `GSAP` · `Tailwind CSS` · `PostgreSQL`
 
 ---
 
