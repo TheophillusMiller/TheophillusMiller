@@ -30,5 +30,6 @@ Student at Hinthar building role-isolated web platforms, interactive 3D interfac
 
 | Package | Purpose | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **`jank-killer`** | Cross-browser (Chromium + Firefox/Gecko) UI/scroll jank CLI & MCP server | TypeScript, Playwright, MCP SDK, Zod | [npm](https://www.npmjs.com/package/jank-killer) · [Repository](https://github.com/TheophillusMiller/jank-killer) |
 | **`ai-zod-repair`** | Zod validation repair loop & automatic `429` model failover | TypeScript, Vercel AI SDK, Zod | [npm](https://www.npmjs.com/package/ai-zod-repair) · [Repository](https://github.com/TheophillusMiller/ai-zod-repair) |
 | **`r3f-canvas-badge`** | Zero-DOM, HiDPI canvas-sprite 3D badges for R3F | TypeScript, React Three Fiber, Three.js | [npm](https://www.npmjs.com/package/r3f-canvas-badge) · [Repository](https://github.com/TheophillusMiller/r3f-canvas-badge) |
